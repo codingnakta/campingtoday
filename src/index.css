@@ -1,0 +1,77 @@
+@import "tailwindcss";
+
+@theme {
+  /* Primary */
+  --color-primary:       #3F5A46;
+  --color-primary-dark:  #2F4435;
+  --color-primary-light: #6F8573;
+  --color-primary-soft:  #E3E9E2;
+
+  /* Background */
+  --color-bg:       #F8F5EF;
+  --color-bg-white: #FFFFFF;
+  --color-bg-muted: #EFE7D8;
+
+  /* Surface */
+  --color-surface:       #FFFFFF;
+  --color-surface-muted: #F2EBDD;
+  --color-surface-green: #E3E9E2;
+
+  /* Text */
+  --color-text:           #222222;
+  --color-text-secondary: #6B6F68;
+  --color-text-muted:     #9A9A90;
+  --color-text-inverse:   #FFFFFF;
+
+  /* Border */
+  --color-border:        #D8D2C4;
+  --color-border-strong: #B8B09F;
+  --color-border-focus:  #3F5A46;
+
+  /* Accent */
+  --color-accent-warm:   #A66A3F;
+  --color-accent-yellow: #C59A46;
+  --color-accent-red:    #B94A3D;
+
+  /* Font */
+  --font-sans: 'Pretendard', system-ui, sans-serif;
+  --font-maru: 'MaruBuri', serif;
+}
+
+@font-face {
+  font-family: 'MaruBuri';
+  font-weight: 200;
+  src: url('./assets/fonts/MaruBuri-ExtraLight.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'MaruBuri';
+  font-weight: 300;
+  src: url('./assets/fonts/MaruBuri-Light.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'MaruBuri';
+  font-weight: 400;
+  src: url('./assets/fonts/MaruBuri-Regular.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'MaruBuri';
+  font-weight: 600;
+  src: url('./assets/fonts/MaruBuri-SemiBold.ttf') format('truetype');
+}
+@font-face {
+  font-family: 'MaruBuri';
+  font-weight: 700;
+  src: url('./assets/fonts/MaruBuri-Bold.ttf') format('truetype');
+}
+
+@layer base {
+  * {
+    font-family: var(--font-sans);
+  }
+}
+
+@layer utilities {
+  .font-maru {
+    font-family: 'MaruBuri', serif;
+  }
+}
