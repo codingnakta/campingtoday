@@ -39,7 +39,7 @@ function NavLink({ href, children }) {
 
 export default function Header() {
   return (
-    <header className="fixed top-0 left-0 right-0 h-20 z-50 bg-bg flex items-center justify-between shadow-[0_4px_12px_0_rgba(0,0,0,0.08)]">
+    <header className="fixed top-0 left-0 right-0 h-20 z-[1001] bg-bg flex items-center justify-between shadow-[0_4px_12px_0_rgba(0,0,0,0.08)]">
       <div
         className='h-full p-4 flex gap-4 items-center cursor-pointer'
         onClick={() => scrollTo('hero')}
